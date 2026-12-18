@@ -1,0 +1,18 @@
+# 本地 cookie / 配置，不要提交
+cookies.txt
+.env
+*.cookie
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

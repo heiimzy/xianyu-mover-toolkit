@@ -1,0 +1,3 @@
+# 把浏览器里 goofish.com 的 Cookie 字符串贴进来（一行，分号分隔）。
+# 关键字段：_m_h5_tk、_m_h5_tk_enc、unb、cookie2、cna、_tb_token_、sgcookie、havana_lgc2_77
+cna=REPLACE_ME; cookie2=REPLACE_ME; _m_h5_tk=REPLACE_ME_REPLACE_ME; _m_h5_tk_enc=REPLACE_ME; _tb_token_=REPLACE_ME; unb=REPLACE_ME; sgcookie=REPLACE_ME; havana_lgc2_77=REPLACE_ME

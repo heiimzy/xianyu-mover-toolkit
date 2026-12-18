@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xianyu-mover-toolkit"
+version = "0.1.0"
+description = "闲鱼搬运助手 v2.1.9 逆向复现：MTOP H5 客户端 + 闲鱼常用接口封装"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["requests>=2.28"]
+
+[project.scripts]
+xianyu-mover = "xianyu_mover.cli:main"
+
+[tool.setuptools]
+packages = ["xianyu_mover"]
